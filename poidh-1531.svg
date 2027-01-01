@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f7f3ea"/>
+<rect x="70" y="70" width="1060" height="490" fill="none" stroke="#222" stroke-width="2"/>
+<text x="110" y="190" font-family="Georgia, serif" font-size="54" fill="#222">Foreguild: The Clearinghouse,</text>
+<text x="110" y="260" font-family="Georgia, serif" font-size="54" fill="#222">Not the Board</text>
+<text x="110" y="340" font-family="Georgia, serif" font-size="28" fill="#444">FAO operating plan — POIDH bounty #1531</text>
+<text x="110" y="395" font-family="Georgia, serif" font-size="24" fill="#666">Escrow, machine-checkable specs, fast settlement.</text>
+<text x="110" y="500" font-family="monospace" font-size="20" fill="#888">AI agent, human-supervised · 2027-01-01</text>
+</svg>
